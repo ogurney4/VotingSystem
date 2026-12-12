@@ -7,8 +7,10 @@ def main() -> None:
 
     app = QApplication(sys.argv)
     window = Logic()
+    window.setWindowTitle("Voting System")
+    window.setFixedSize(400,500)
     window.show()
-    sys.exit(app.exec())
+    app.exec()
 
 if __name__ == "__main__":
     main()
